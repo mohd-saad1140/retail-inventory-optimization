@@ -1,4 +1,4 @@
-CREATE TABLE Produccts (
+CREATE TABLE Products (
     product_id INT PRIMARY KEY AUTO_INCREMENT,
     product_name VARCHAR(100) NOT NULL,
     category VARCHAR(50),
@@ -10,11 +10,7 @@ CREATE TABLE Stores (
     store_name VARCHAR(100) NOT NULL,
     max_capacity INT NOT NULL
 );
-CREATE TABLE Storess (
-    store_id INT PRIMARY KEY AUTO_INCREMENT,
-    store_name VARCHAR(100) NOT NULL,
-    max_capacity INT NOT NULL
-);
+
 CREATE TABLE Inventory_Sales (
     transaction_id INT PRIMARY KEY AUTO_INCREMENT,
     product_id INT,
